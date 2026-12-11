@@ -1,0 +1,7 @@
+# Python 3.10.16; checked with CUDA 11.8 GPU and CPU builds of PyTorch 2.5.1.
+# Install the desired PyTorch build first using the instructions in README.md.
+torch==2.5.1
+numpy==1.24.4
+pandas==1.5.3
+scikit-learn==1.7.2
+matplotlib==3.7.1

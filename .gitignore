@@ -1,0 +1,29 @@
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Training artifacts and datasets (source/redistribution terms to be confirmed)
+Checkpoint/
+*.pth
+*.pt
+Data/*.csv
+Data/*.zip
+Data/*.parquet
+# Old figures were generated before the attention and embedding fixes.
+/pred_temp_curve_idx*.png
+
+# Local secrets and editor files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
